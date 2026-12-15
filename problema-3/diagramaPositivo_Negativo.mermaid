@@ -1,0 +1,10 @@
+flowchart TD
+    A([Inicio]) --> B[/Leer numero/]
+    B --> C{"¿numero > 0?"}
+    C -- Sí --> D[/"Escribir 'El número es positivo'"/]
+    C -- No --> E{"¿numero < 0?"}
+    E -- Sí --> F[/"Escribir 'El número es negativo'"/]
+    E -- No --> G[/"Escribir 'El número es cero'"/]
+    D --> H([Fin])
+    F --> H
+    G --> H
